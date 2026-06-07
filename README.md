@@ -19,6 +19,7 @@
 
 - 🛠️ I build infrastructure and pipelines for ML/AI systems
 - 🧪 Exploring reasoning models, post-training (SFT/RL), and dataset pipelines
+- 🎓 From physics to ML/AI infrastructure
 - 🌐 Writing and projects at [maxloge.dev](https://maxloge.dev)
 
 ### Tech
